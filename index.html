@@ -4,29 +4,9 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>WR Higienização de Estofados GO</title>
-<meta name="description" content="Higienização profissional de sofás, colchões e estofados em Goiânia e região. Solicite seu orçamento pelo WhatsApp.">
+<title>WR Higienização de Estofados GO | Goiânia e Região</title>
+<meta name="description" content="Higienização profissional de sofás, colchões e estofados em Goiânia, Goianira e região. Solicite seu orçamento pelo WhatsApp.">
 
-<style>
-*{box-sizing:border-box}
-body{margin:0;font-family:Arial,sans-serif;color:#222;background:#f5f7fa}
-header{background:#071d38;color:white;padding:25px 15px;text-align:center}
-header h1{margin:0;color:#28a9ef;font-size:27px}
-header p{margin-bottom:0}
-.hero{background:linear-gradient(135deg,#071d38,#075b91);color:white;text-align:center;padding:65px 20px}
-.hero h2{font-size:34px;margin:0 0 15px}
-.hero p{font-size:18px;line-height:1.6}
-.botao{display:inline-block;background:#16b95b;color:white;padding:16px 25px;border-radius:8px;text-decoration:none;font-weight:bold;margin-top:15px}
-section{padding:40px 20px;text-align:center}
-section h2{color:#075b91}
-.servicos{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;max-width:950px;margin:auto}
-.card{background:white;padding:25px;border-radius:12px;box-shadow:0 3px 12px #0001}
-.card h3{color:#075b91}
-.diferenciais{background:#e7f3fa}
-footer{background:#071d38;color:white;text-align:center;padding:30px 15px}
-footer p{line-height:1.8}
-</style>
-<head>
 <!-- Google Ads -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18443482604"></script>
 <script>
@@ -35,63 +15,211 @@ function gtag(){dataLayer.push(arguments);}
 gtag('js', new Date());
 gtag('config', 'AW-18443482604');
 </script>
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:Arial,sans-serif;color:#142b43;background:#fff;line-height:1.6}
+:root{--azul:#075b91;--escuro:#071d38;--claro:#e7f3fa;--destaque:#13a9d6}
+header{background:var(--escuro);padding:15px 6%;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:15px}
+.logo{width:145px}
+nav{display:flex;gap:20px;flex-wrap:wrap}
+nav a{color:white;text-decoration:none;font-weight:bold;font-size:14px}
+.hero{background:linear-gradient(120deg,#071d38,#075b91);color:white;padding:65px 7%;display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:35px}
+.hero h1{font-size:42px;line-height:1.15;margin:15px 0}
+.hero p{font-size:18px;margin-bottom:22px}
+.hero img{width:100%;border-radius:18px;max-height:430px;object-fit:cover}
+.btn{display:inline-block;background:#13a9d6;color:white;text-decoration:none;padding:14px 22px;border-radius:9px;font-weight:bold;margin:5px 5px 5px 0}
+.btn:hover{opacity:.85}
+.btn.secundario{background:white;color:var(--azul)}
+.telefones{margin-top:20px;font-weight:bold}
+.telefones a{color:white;display:inline-block;margin:5px 15px 5px 0}
+section{padding:65px 7%}
+.titulo{text-align:center;margin-bottom:35px}
+.titulo h2{font-size:32px;color:var(--azul)}
+.titulo p{color:#607080}
+.servicos{background:var(--claro)}
+.grade{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.card{background:white;padding:25px;border-radius:14px;box-shadow:0 5px 18px #0000000c}
+.card h3{color:var(--azul);margin-bottom:10px}
+.card p{color:#586b7c}
+.sobre{display:grid;grid-template-columns:1fr 1fr;gap:35px;align-items:center}
+.sobre h2{font-size:30px;color:var(--azul);margin-bottom:15px}
+.diferenciais{background:var(--claro)}
+.diferenciais .card{text-align:center}
+.numero{font-size:32px;color:var(--destaque);font-weight:bold}
+.avaliacoes{background:#f6f9fc}
+.nota{text-align:center;margin-bottom:25px}
+.nota strong{font-size:45px;color:var(--azul)}
+.estrelas{color:#f4b400;font-size:24px}
+.avaliacao{border-left:4px solid var(--destaque)}
+.avaliacao small{color:#6c7d8c}
+.galeria{background:white}
+.foto{min-height:190px;border-radius:13px;background:linear-gradient(135deg,#e7f3fa,#b8dced);display:flex;align-items:center;justify-content:center;text-align:center;padding:20px;color:#075b91;font-weight:bold}
+.foto img{width:100%;height:220px;object-fit:cover;border-radius:13px}
+.area{background:var(--claro);text-align:center}
+.area p{margin:10px 0}
+.faq .card{margin-bottom:12px}
+.cta{background:var(--escuro);color:white;text-align:center}
+.cta h2{font-size:32px;margin-bottom:15px}
+footer{background:#071426;color:white;text-align:center;padding:30px 15px}
+footer p{line-height:1.8}
+.whatsapp-fixo{position:fixed;bottom:20px;right:18px;background:#20b85a;color:white;text-decoration:none;padding:14px 18px;border-radius:35px;font-weight:bold;box-shadow:0 4px 15px #0003;z-index:10}
+@media(max-width:750px){
+.hero,.sobre{grid-template-columns:1fr}
+.hero h1{font-size:33px}
+.grade{grid-template-columns:1fr}
+header{justify-content:center}
+nav{justify-content:center}
+section{padding:48px 6%}
+}
+</style>
 </head>
 
 <body>
 
 <header>
-<h1>WR HIGIENIZAÇÃO DE ESTOFADOS GO</h1>
-<p>Seu sofá limpo, higienizado e renovado!</p>
+<img class="logo" src="https://wrhigienizacao.vercel.app/logo.png" alt="WR Higienização">
+<nav>
+<a href="#servicos">Serviços</a>
+<a href="#sobre">Sobre</a>
+<a href="#galeria">Fotos</a>
+<a href="#avaliacoes">Avaliações</a>
+<a href="#contato">Contato</a>
+</nav>
 </header>
 
+<main>
 <div class="hero">
-<h2>Seu sofá merece uma limpeza profissional!</h2>
-<p>Eliminamos sujeiras, odores e resíduos acumulados.<br>Mais cuidado, conforto e bem-estar para sua família.</p>
-<a class="botao" href="https://wa.me/5562993199236">SOLICITAR ORÇAMENTO</a>
+<div>
+<p>HIGIENIZAÇÃO PROFISSIONAL</p>
+<h1>Seu sofá merece cuidado de verdade!</h1>
+<p>Higienização de sofás, colchões e estofados residenciais e automotivos em Goiânia e região.</p>
+<a class="btn" href="https://wa.me/5562993199236?text=Olá!%20Quero%20solicitar%20um%20orçamento." target="_blank">Solicitar orçamento</a>
+<a class="btn secundario" href="#servicos">Nossos serviços</a>
+<div class="telefones">
+<p>Fale conosco:</p>
+<a href="tel:+5562993199236">(62) 99319-9236</a>
+<a href="tel:+55629999827287">(62) 99982-7287</a>
+</div>
+</div>
+<img src="https://wrhigienizacao.vercel.app/_assets/profissional-higienizando-sofa.Cj1RL5S3_ZbQtNK.webp" alt="Higienização profissional de sofá">
 </div>
 
-<section>
-<h2>Nossos Serviços</h2>
-<div class="servicos">
-<div class="card">
-<h3>🛋️ Higienização de Sofás</h3>
-<p>Limpeza profunda para renovar seu sofá.</p>
+<section id="servicos" class="servicos">
+<div class="titulo">
+<h2>Nossos serviços</h2>
+<p>Cuidado profissional para seus estofados.</p>
+</div>
+<div class="grade">
+<div class="card"><h3>Higienização de sofás</h3><p>Limpeza profissional de sofás e estofados residenciais.</p></div>
+<div class="card"><h3>Colchões</h3><p>Higienização de colchões para mais cuidado e conforto.</p></div>
+<div class="card"><h3>Cadeiras e poltronas</h3><p>Limpeza de cadeiras, poltronas e outros estofados.</p></div>
+<div class="card"><h3>Bebê conforto</h3><p>Higienização conforme avaliação da peça.</p></div>
+<div class="card"><h3>Estofados automotivos</h3><p>Bancos, carpetes, forros de porta e porta-malas.</p></div>
+<div class="card"><h3>Atendimento para empresas</h3><p>Soluções para estabelecimentos e empresas.</p></div>
+</div>
+</section>
+
+<section id="sobre" class="sobre">
+<div>
+<h2>Quem somos</h2>
+<p>A WR Higienização de Estofados GO trabalha com cuidado, dedicação e profissionalismo para deixar seus estofados limpos e bem cuidados.</p>
+<p>Atendemos Goiânia, Goianira e Região Metropolitana, conforme disponibilidade.</p>
+<a class="btn" href="https://wa.me/5562993199236" target="_blank">Fale conosco</a>
 </div>
 <div class="card">
-<h3>🛏️ Higienização de Colchões</h3>
-<p>Mais cuidado e limpeza para suas noites de sono.</p>
+<h3>Por que escolher a WR?</h3>
+<p>✓ Atendimento próximo e personalizado</p>
+<p>✓ Cuidado com cada peça</p>
+<p>✓ Orçamento pelo WhatsApp</p>
+<p>✓ Atendimento residencial e automotivo</p>
 </div>
-<div class="card">
-<h3>🚗 Higienização Automotiva</h3>
-<p>Limpeza de bancos, carpetes e estofados automotivos.</p>
+</section>
+
+<section id="galeria" class="galeria">
+<div class="titulo">
+<h2>Nossos trabalhos</h2>
+<p>Em breve, fotos reais dos nossos serviços de antes e depois.</p>
 </div>
-<div class="card">
-<h3>✨ Impermeabilização</h3>
-<p>Proteção adicional para seus estofados.</p>
+<div class="grade">
+<div class="foto">Espaço para foto de sofá antes e depois</div>
+<div class="foto">Espaço para foto de colchão higienizado</div>
+<div class="foto">Espaço para foto de estofado automotivo</div>
+</div>
+</section>
+
+<section id="avaliacoes" class="avaliacoes">
+<div class="titulo">
+<h2>O que nossos clientes dizem</h2>
+</div>
+<div class="nota">
+<strong>5,0</strong>
+<div class="estrelas">★★★★★</div>
+<p>5 avaliações no Google, conforme informações publicadas pela empresa.</p>
+</div>
+<div class="grade">
+<div class="card avaliacao">
+<div class="estrelas">★★★★★</div>
+<p>“Serviço impecável! Chegaram pontualmente, e a limpeza dos bancos ficou perfeita. O carro ficou com aparência de novo. Muito satisfeita com o resultado e com a qualidade do atendimento.”</p>
+<br><b>Izolda Beatriz</b>
+<small>Avaliação do Google fornecida pela empresa</small>
+</div>
+<div class="card avaliacao">
+<div class="estrelas">★★★★★</div>
+<p>“Chegaram no horário, foram detalhistas na limpeza do sofá e deixaram tudo organizado. Ótima equipe.”</p>
+<br><b>Welerson Reis</b>
+<small>Avaliação do Google fornecida pela empresa</small>
+</div>
+<div class="card avaliacao">
+<div class="estrelas">★★★★★</div>
+<p>“Excelentes profissionais. Depois da lavagem dos estofados deixam tudo organizado e limpo!”</p>
+<br><b>Larissa Ramalho</b>
+<small>Avaliação do Google fornecida pela empresa</small>
 </div>
 </div>
 </section>
 
-<section class="diferenciais">
-<h2>Por que escolher a WR?</h2>
-<p>✔ Atendimento profissional</p>
-<p>✔ Equipamentos especializados</p>
-<p>✔ Cuidado com seu estofado</p>
-<p>✔ Orçamento sem compromisso</p>
+<section class="area">
+<div class="titulo">
+<h2>Onde atendemos</h2>
+<p>Goiânia e Região Metropolitana</p>
+</div>
+<p>✓ Goiânia</p>
+<p>✓ Goianira</p>
+<p>✓ Aparecida de Goiânia</p>
+<p>✓ Trindade</p>
+<p>✓ Senador Canedo</p>
+<p>✓ Outras localidades sob consulta</p>
 </section>
 
-<section>
-<h2>Atendemos Goiânia e Região</h2>
-<p>Goiânia, Goianira, Aparecida de Goiânia, Trindade e Senador Canedo.</p>
-<a class="botao" href="https://wa.me/5562993199236">FALE CONOSCO PELO WHATSAPP</a>
+<section class="faq">
+<div class="titulo">
+<h2>Perguntas frequentes</h2>
+</div>
+<div class="card"><h3>A WR atende Goiânia e região?</h3><p>Sim. Atendemos Goiânia, Goianira e Região Metropolitana, conforme disponibilidade.</p></div>
+<div class="card"><h3>Quais estofados podem ser higienizados?</h3><p>Sofás, colchões, cadeiras, poltronas, bebê conforto e estofados automotivos.</p></div>
+<div class="card"><h3>Como solicitar um orçamento?</h3><p>Envie fotos e informações do item pelo WhatsApp para receber uma avaliação.</p></div>
 </section>
+
+<section id="contato" class="cta">
+<h2>Vamos cuidar do seu estofado?</h2>
+<p>Solicite seu orçamento sem compromisso!</p>
+<a class="btn" href="https://wa.me/5562993199236?text=Olá!%20Gostaria%20de%20um%20orçamento." target="_blank">WhatsApp principal</a>
+<a class="btn secundario" href="https://wa.me/55629999827287" target="_blank">WhatsApp secundário</a>
+<p style="margin-top:18px">(62) 99319-9236 | (62) 99982-7287</p>
+</section>
+</main>
 
 <footer>
-<h2>WR HIGIENIZAÇÃO DE ESTOFADOS GO</h2>
-<p>Telefone: (62) 99319-9236<br>
-WhatsApp: (62) 99982-7287</p>
-<p>Solicite seu orçamento!</p>
+<img src="https://wrhigienizacao.vercel.app/logo.png" alt="WR Higienização" style="width:120px">
+<p>WR HIGIENIZAÇÃO DE ESTOFADOS GO</p>
+<p>Atendimento em Goiânia e região</p>
+<p>WhatsApp: (62) 99319-9236</p>
+<p>© 2026 WR Higienização de Estofados GO. Todos os direitos reservados.</p>
 </footer>
+
+<a class="whatsapp-fixo" href="https://wa.me/5562993199236" target="_blank">WhatsApp</a>
 
 </body>
 </html>
